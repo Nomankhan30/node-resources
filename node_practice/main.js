@@ -16,3 +16,14 @@ console.log("RESOLVED PATH", path.resolve('file.txt'));
 console.log("\n")
 console.log(path.resolve('/users', 'docs', 'file.txt'));
 
+
+console.log(path.relative('/users/docs/file1.txt', '/users/docs/file2.txt'));
+const from = "Projects/node-practice/01_path_module";
+// const to = "E:/Projects/node-practice/uploads";
+const to = "uploads"
+
+console.log("CHECKING::", path.relative(from, to));
+console.log(path.resolve('', '/tmp/file/', ''));
+console.log("$$$$$$$")
+console.log(path.resolve('', 'foo', '', 'bar'))
+console.log(path.resolve('/bar', '/faroo'))
